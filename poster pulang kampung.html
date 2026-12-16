@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sonang.com</title>
+
+    <style>
+        body {
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2fDj1CGzs3BoIKTSjLtFGxj6_QkmBdfedoyVrAvWqicjpxzHJckCXNT-I&s=10");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .poster-utama {
+            text-align: center;
+            margin: 25px auto 40px;
+        }
+
+        .poster-utama img {
+            width: 220px;
+            border-radius: 15px;
+            border: 3px solid white;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 30px;
+            text-shadow: 2px 2px 8px black;
+            margin-bottom: 35px;
+        }
+
+        .daftar-gambar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(0,0,0,0.35);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .daftar-gambar img {
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            transition: 0.3s;
+        }
+
+        .daftar-gambar img:hover {
+            transform: translateY(-8px) scale(1.04);
+        }
+
+        .panah {
+            width: 70px;
+            box-shadow: none !important;
+            border-radius: 0 !important;
+        }
+
+        /* BAGIAN MUSIK */
+        .musik {
+            text-align: center;
+            margin: 35px auto;
+            padding: 20px;
+            background: rgba(0,0,0,0.7);
+            border: 1px solid rgba(255,255,255,0.4);
+            border-radius: 15px;
+            max-width: 350px;
+            color: white;
+        }
+
+        .musik h2 {
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .musik iframe {
+            width: 100%;
+            max-width: 320px;
+            height: 180px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 23px;
+            }
+
+            .daftar-gambar img:not(.panah) {
+                width: 130px;
+            }
+
+            .panah {
+                width: 45px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="poster-utama">
+        <img src="https://cdn-jpr.jawapos.com/images/38/2026/09/12/pulang-kampung-adnTS.webp">
+    </div>
+
+    <h1>Ini semua adalah pemain utama film pulang kampung</h1>
+
+    <div class="daftar-gambar">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9kkIGDr_o4zIVRTxR0j5BsTXewf4ZBzJqbWCpC7OYDQ&s=10" width="200">
+
+        <img class="panah" src="https://png.pngtree.com/png-vector/20190419/ourmid/pngtree-vector-right-arrow-icon-png-image_956430.jpg">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuHOI3Nb7JpRdfIfufJ9M74sBGWbyqEJN-ZR4VTgOYWQurSTUPunJz5i8&s=10" width="200">
+
+        <img class="panah" src="https://png.pngtree.com/png-vector/20190419/ourmid/pngtree-vector-right-arrow-icon-png-image_956430.jpg">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpL899dsznCHisJ67ksEA68Suw30kMfL4n05WBYu7GnA&s=10" width="200">
+
+        <img class="panah" src="https://png.pngtree.com/png-vector/20190419/ourmid/pngtree-vector-right-arrow-icon-png-image_956430.jpg">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRClkm3qgaZydTjfw_h6vAF67tBVgRYWIjBA6p_n7xXoJsxYvmFzPXaJ7c&s=10" width="200">
+
+    </div>
+
+    <!-- MUSIK -->
+    <div class="musik">
+        <h2>Bisa di klik lagu nya</h2>
+
+        <iframe
+            src="https://www.youtube.com/embed/-75QcIALcpA"
+            title="Musik Website"
+            allow="encrypted-media; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>
